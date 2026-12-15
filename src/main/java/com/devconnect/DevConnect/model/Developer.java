@@ -147,9 +147,7 @@ public class Developer {
 
     // Is this method safe?
     public void setSkills(List<Skill> skills) {
-        if (skills == null) {
-            this.skills = skills;
-        }
+        this.skills = skills == null ? new ArrayList<>() : skills;
     }
 
     public void addSkill(Skill skill) {
@@ -160,9 +158,7 @@ public class Developer {
     }
 
     public void addSkills(List<Skill> skills) {
-        if (skills == null) {
-            this.skills = skills;
-        } else {
+        if (skills != null) {
             this.skills.addAll(skills);
         }
     }

@@ -28,6 +28,14 @@ public class CreateDeveloperRequest {
     @Size(max = 255, message = "LinkedIn URL must not exceed 255 characters")
     private String linkedInUrl;
 
+    @NotBlank(message = "Phone number is required and must not be blank")
+    private String phoneNumber;
+
+    @Size(max = 255, message = "City must not exceed 255 characters")
+    private String city;
+
+    private java.util.List<String> skills = new java.util.ArrayList<>();
+
     // Constructors
 
     public CreateDeveloperRequest() {}
@@ -47,6 +55,13 @@ public class CreateDeveloperRequest {
         this.githubUrl = githubUrl;
         this.linkedInUrl = linkedinUrl;
     }
+
+    public String getPhoneNumber() { return phoneNumber; }
+    public void setPhoneNumber(String phoneNumber) { this.phoneNumber = phoneNumber; }
+    public String getCity() { return city; }
+    public void setCity(String city) { this.city = city; }
+    public java.util.List<String> getSkills() { return skills; }
+    public void setSkills(java.util.List<String> skills) { this.skills = skills; }
 
     // Getter and Setter Methods
 
