@@ -9,6 +9,6 @@ public class DevConnectApplication {
 	public static void main(String[] args) {
 
 		SpringApplication.run(DevConnectApplication.class, args);
-	}
 
+	}
 }
